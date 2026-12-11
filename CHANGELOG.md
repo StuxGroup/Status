@@ -4,6 +4,14 @@ All notable changes to Stux.Group's status page (status.stux.group) are document
 v26.10.23 it uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with
 `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.11
+
+### Added
+
+- **ICO registration.** The legal pages say Stux Group Ltd is registered with the UK Information Commissioner's
+  Office as a data controller, registration number ZC302579 (`legal.company` in `.githup.yml`, effective
+  11 December 2026)
+
 ## v26.11.21
 
 ### Fixed
